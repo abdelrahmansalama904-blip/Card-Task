@@ -1,0 +1,905 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 1700px;      
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    perspective: 600px;
+
+
+}
+
+.ground{
+    background-image: url(../images/FB_IMG_1706645703045.jpg);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    
+}
+.header{
+    width:100%;
+    height: 70px ;
+    background-color: #c9c9c9;
+    border-radius: 8px;
+    position: fixed;
+    z-index: 20;
+}
+.img1{
+    height: 70px;
+    width: 140px;
+    margin-left: 120px;
+    float: left;
+}
+.links{
+    list-style: none;
+    float: left; 
+    margin-left: 520px;
+    color: black;
+    position: absolute;
+    margin-top: 25px;
+}
+.links li{
+    display: inline;
+    margin-left: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 70px;
+}
+.links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+li:hover{
+    text-decoration: underline;
+    color: rgb(255, 255, 255);
+}
+.links li a:hover{
+    color: rgb(255, 255, 255);
+}
+
+.home-overlay{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top:  0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.home-content{
+    color: #ffffff;
+    width: 70%;
+    position: absolute;
+    top:  50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+.home-title1{
+    font-size: 50px;
+    text-transform: uppercase;
+
+}
+.home-p1{
+    letter-spacing: 1.5px;
+    margin: 15px  0px;
+    opacity: 0.5;
+}
+.home-btn{
+    width: 140px;
+    padding: 16px 0px;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+.home-btn2{
+    background-color: blue;
+    color: #fff;
+    margin-left: 5px;
+}
+.home-btn:hover{
+    opacity: 0.5;
+}
+
+.welcome{
+    text-align: center;
+    margin-top: 70px;
+    text-transform: capitalize;
+    font-size: 40px; 
+}
+.line{
+    width: 190px;
+    height: 2px;
+    background-color: rgb(139, 139, 139);
+    margin: auto;
+    margin-top:10px;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.cec1 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+    /* transform: translate(10px); */
+}
+
+.cec1 , .front1 , .back1  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front1 , .back1 {
+    position: absolute;
+}
+.cec1:hover {
+    transform: rotateY(180deg) ;  
+}
+.front1 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1731514826915.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back1 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind1{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod1{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec1{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri1{
+    text-align: center;
+    margin-top: 5px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn1{
+    width: 80px;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn1:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec2 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec2 , .front2 , .back2  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front2 , .back2 {
+    position: absolute;
+}
+.cec2:hover {
+    transform: rotateY(180deg) ;  
+}
+.front2 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1675854899743.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back2 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind2{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod2{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec2{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri2{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn2{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn2:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec3 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec3 , .front3 , .back3  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front3 , .back3 {
+    position: absolute;
+}
+.cec3:hover {
+    transform: rotateY(180deg) ;  
+}
+.front3 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1674235026454.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back3 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind3{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod3{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec3{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri3{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn3{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn3:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec4 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec4 , .front4 , .back4  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front4 , .back4 {
+    position: absolute;
+}
+.cec4:hover {
+    transform: rotateY(180deg) ;  
+}
+.front4 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1721996804230.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back4 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind4{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod4{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec4{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri4{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn4{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn4:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec5 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec5 , .front5 , .back5  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front5 , .back5 {
+    position: absolute;
+}
+.cec5:hover {
+    transform: rotateY(180deg) ;  
+}
+.front5 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1706626964934.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back5 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind5{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod5{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec5{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri5{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn5{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn5:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec6 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec6 , .front6 , .back6  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front6 , .back6 {
+    position: absolute;
+}
+.cec6:hover {
+    transform: rotateY(180deg) ;  
+}
+.front6 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/webp_mobile_listing_main_2018_BMW_M5__2_.webp);
+    background-position: center;
+    background-size: cover;
+}
+.back6 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind6{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod6{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec6{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri6{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 23px;
+    color: #fff;
+}
+.btn6{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn6:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec7 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec7 , .front7 , .back7  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front7 , .back7 {
+    position: absolute;
+}
+.cec7:hover {
+    transform: rotateY(180deg) ;  
+}
+.front7 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/big-up_38ebcaacfc79414408064672c926399c.png);
+    background-position: center;
+    background-size: cover;
+}
+.back7 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind7{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod7{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec7{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri7{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn7{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn7:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec8 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec8 , .front8 , .back8  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front8 , .back8 {
+    position: absolute;
+}
+.cec8:hover {
+    transform: rotateY(180deg) ;  
+}
+.front8 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1674313526822.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back8 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind8{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod8{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec8{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri8{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 23px;
+    color: #fff;
+}
+.btn8{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn8:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec9 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec9 , .front9 , .back9  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front9 , .back9 {
+    position: absolute;
+}
+.cec9:hover {
+    transform: rotateY(180deg) ;  
+}
+.front9 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/FB_IMG_1725944223362.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.back9 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind9{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod9{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec9{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri9{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn9{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn9:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.cec10 {
+    margin-left: 50px;
+    position: relative;
+    transition: all 1s ;
+    transform-style: preserve-3d;
+    margin-top: 100px;
+    text-align: center;
+    float: left;
+}
+
+.cec10 , .front10 , .back10  {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.front10 , .back10 {
+    position: absolute;
+}
+.cec10:hover {
+    transform: rotateY(180deg) ;  
+}
+.front10 {
+    z-index: 1;
+    backface-visibility: hidden;     
+    background-image: url(../images/5667613315fc47ad9b5ce922daf63381_ac62cf6c-3310-4158-b9f3-8bb03d5083fa.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.back10 {
+    background-color: rgb(133, 133, 133);
+    transform: rotateY(180deg) ;  
+}
+.kind10{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    font-size: 35px;
+    color: #fff;
+}
+.mod10{
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.dec10{
+    text-align: center;
+    margin-top: 15px;
+    text-transform: capitalize;
+    color: #464646;
+}
+.pri10{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: #fff;
+}
+.btn10{
+    width: 80px;
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 20px 50px;
+    border: 0;
+    font-weight: bolder;
+}
+.btn10:hover{
+    background-color: #464646;
+    transition: 1s;
+    transform: scale(1.2 , 1.2);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.last-section{
+    width: 100%;
+    height: 350px;
+    /* background-color: rgb(212, 212, 247); */
+    margin-top: 660px;
+    text-align: center;
+}
+.img-last-section{
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-top: 150px;
+}
+.lastp{
+    margin-top: 20px;
+    text-transform: capitalize;
+    color: rgba(0,0 ,0 , 0.5);
+    font-size: 15px;
+}
+
